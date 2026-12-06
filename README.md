@@ -29,12 +29,13 @@ The site is content-driven rather than CMS-driven: identity, projects and skills
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **[Fletched](https://frhan-portfolio.vercel.app/projects/fletched)** | App Store release, website and Supabase fixes for an archery ballistics product. | React, Vite, Supabase |
-| **[Live marketplace migration](https://frhan-portfolio.vercel.app/projects/marketplace-migration)** | A production Laravel marketplace moved to a Docker Compose server — application, MySQL, uploaded media, scheduled jobs, domain and SSL. | Laravel, MySQL, Docker |
-| **[PropManage](https://frhan-portfolio.vercel.app/projects/propmanage)** | Property management platform with nested properties, a transaction ledger, PDF invoices, real-time notifications and a maintenance state machine. | Django, React, PostgreSQL |
 | **[Parts Seekr](https://frhan-portfolio.vercel.app/projects/parts-seekr)** | Photo-based parts search returning a price-sorted list of listings from eBay and SerpApi. | Next.js, TypeScript, Supabase |
+| **[PropManage](https://frhan-portfolio.vercel.app/projects/propmanage)** | Property management platform with nested properties, a transaction ledger, PDF invoices, real-time notifications and a maintenance state machine. | Django, React, PostgreSQL |
 | **[MarketFlow](https://frhan-portfolio.vercel.app/projects/marketflow)** | Multi-vendor B2B marketplace with buyer, seller and admin roles, stock, orders and commission calculation. | Laravel, MySQL, Docker |
+| **[FreelanceFlow](https://frhan-portfolio.vercel.app/projects/freelance-tracker)** | Invoicing workspace where an approval-gated LLM drafts overdue reminders, with server-side totals and a queued outbox. | React, FastAPI, PostgreSQL |
+| **[Live marketplace migration](https://frhan-portfolio.vercel.app/projects/marketplace-migration)** | A production Laravel marketplace moved to a Docker Compose server — application, MySQL, uploaded media, scheduled jobs, domain and SSL. | Laravel, MySQL, Docker |
 
-The full index — thirteen entries across client work, migrations and personal builds — is at **[frhan-portfolio.vercel.app/work](https://frhan-portfolio.vercel.app/work)**.
+The full index — seventeen entries across client work, migrations and personal builds — is at **[frhan-portfolio.vercel.app/work](https://frhan-portfolio.vercel.app/work)**.
 
 <p align="center">
   <img src="docs/work-desktop.png" alt="The work index: a three-column grid of featured projects with screenshots, descriptions and stack tags." width="100%" />
@@ -51,7 +52,7 @@ The full index — thirteen entries across client work, migrations and personal 
 
 ## What's in the build
 
-- **Static by default.** The homepage, the work index and all thirteen project notes are prerendered at build time. There is no database, no runtime API and no client-side data fetching.
+- **Static by default.** The homepage, the work index and all seventeen project notes are prerendered at build time. There is no database, no runtime API and no client-side data fetching.
 - **Generated social cards.** A 1200×630 card is rendered for the site and for every project using `next/og` and the same fonts and palette as the page. Project cards use the project's lead screenshot; projects without one get a typographic card rather than a substitute image. Screenshots are converted from WebP to JPEG for Satori, and the finished cards are quantised to keep every one under WhatsApp's ~300 KB preview limit.
 - **Search-ready metadata.** Per-page Open Graph and Twitter tags with absolute image URLs, `sitemap.xml` generated from the project data, `robots.txt`, Person JSON-LD with GitHub and LinkedIn in `sameAs`, and Google Search Console verification.
 - **Accessible by construction.** Skip link, semantic landmarks, `sr-only` headings and link text, visible focus states, and a global `prefers-reduced-motion` rule. Colour pairs are held to WCAG AA.

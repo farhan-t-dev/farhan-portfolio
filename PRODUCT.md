@@ -55,9 +55,9 @@ The owner's stated personal register is informal and unpolished (the existing Ab
 
 ## Evidence on Hand
 
-- Thirteen project entries with real descriptions, tags, and outcomes; ten with public repository links, some with live URLs. Two entries carry a lifecycle status: Cognabase and Elonmarket are `retired`, both with no outbound links.
-- Engagement kinds are owner-confirmed, not inferred: client (Fletched, Parts Seekr, MindAcco, Insurance schematic builder, Checkin, AI voice outreach dialer, Cognabase, Elonmarket), migration (Live marketplace migration), personal (PropManage, MarketFlow, GitHub Repository Finder, Freelance Tracker).
-- Eleven project screenshots in `public/projects/`, sourced from live sites or the repositories' own `docs/screenshots` folders and compressed to WebP. Two entries (`voice-dialer`, `freelance-tracker`) have no image; the listings stay in place. `ProjectThumb` renders nothing rather than an empty frame, and a featured project with no screenshot can show a short scope ledger in its plate slot instead.
+- Seventeen project entries with real descriptions, tags, and outcomes; thirteen with public repository links, some with live URLs. Three entries carry a lifecycle status: Cognabase and Elonmarket are `retired`, and Asirat is `private`.
+- Engagement kinds are owner-confirmed, not inferred: client (Fletched, Parts Seekr, MindAcco, Asirat, Insurance schematic builder, Checkin, AI voice outreach dialer, Cognabase, Elonmarket), migration (Live marketplace migration), personal (PropManage, MarketFlow, GitHub Repository Finder, Freelance Tracker, shadow-eval, agent-memory-mini, Bangladesh Address).
+- Twelve project screenshots in `public/projects/`, sourced from live sites or the repositories' own `docs/screenshots` folders and compressed to WebP. Four entries (`shadow-eval`, `asirat`, `agent-memory-mini`, `bangladesh-address`) have no image, and `voice-dialer` declares one that is not in the folder yet; the listings stay in place. `ProjectThumb` renders nothing rather than an empty frame, and a featured project with no screenshot can show a short scope ledger in its plate slot instead.
 - One portrait: `public/images/Me.webp` (1031×1375).
 - An icon at `src/app/icon.svg`.
 - Absent, and not to be fabricated: testimonials, client names beyond the products themselves, performance metrics, pricing, timelines, case-study results, or press.

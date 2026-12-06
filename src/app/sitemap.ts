@@ -11,7 +11,7 @@ const baseUrl = site.siteUrl.replace(/\/$/, "");
  *
  * `lastModified` is omitted on purpose: the site has no per-page edit
  * date, and stamping every URL with the build time would tell crawlers
- * that all thirteen notes changed whenever one line did.
+ * that all seventeen notes changed whenever one line did.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

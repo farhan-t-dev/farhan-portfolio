@@ -64,11 +64,13 @@ export type Project = {
  * `rankedProjects` and never trust array position.
  *
  * Featured entries come first in rank order and fill the lead tier on
- * /work: Fletched, PropManage, the marketplace migration / Parts Seekr,
- * MarketFlow, FreelanceFlow. The migration is the strongest single piece of
- * evidence (a live system moved, database and all). That is the whole
- * point of the flag: rank orders within a tier, the flag decides the
- * tier.
+ * /work. The sequence runs from the most immediately legible client work
+ * down to the smaller open-source contributions: Fletched (App Store and
+ * live site), Parts Seekr, PropManage, MarketFlow, FreelanceFlow, then the
+ * marketplace migration. The migration is the strongest single piece of
+ * evidence (a live system moved, database and all), so it keeps a
+ * featured slot even though it has no screenshot. The flag still decides
+ * the tier; rank only orders entries inside it.
  */
 export const projects: Project[] = [
   {
@@ -106,60 +108,7 @@ export const projects: Project[] = [
     liveUrl: "https://www.partsseekr.com/",
     repoUrl: "https://github.com/farhan-t-dev/snapprice",
     featured: true,
-    rank: 4,
-  },
-  {
-    slug: "mindacco",
-    title: "MindAcco",
-    description:
-      "Production setup, authentication and core bug fixes, Supabase issues, and a Vercel deploy.",
-    images: [
-      {
-        src: "/projects/mindacco.webp",
-        alt: "MindAcco landing page: the headline “Structure for habits that survive a busy week” beside a weekly plan panel listing Deep Work and Daily Steps.",
-      },
-    ],
-    tags: ["Next.js","React","Supabase", "Vercel"],
-    kind: "client",
-    liveUrl: "https://www.mindacco.com/",
-    featured: false,
-    rank: 7,
-  },
-  {
-    slug: "marketplace-migration",
-    title: "Live marketplace migration",
-    description:
-      "Moved a production Laravel marketplace from an old VPS to a new Docker Compose server: application, MySQL database, uploaded media, scheduled jobs, and the domain cutover with SSL.",
-    images: [{ src: "/projects/marketplace_migration.webp" }],
-    tags: ["Laravel", "MySQL", "Grafana", "Docker Compose", "Linux"],
-    kind: "migration",
-    scope: [
-      "Laravel application",
-      "MySQL database",
-      "Uploaded media",
-      "Scheduled jobs",
-      "Domain and SSL",
-    ],
-    featured: true,
-    rank: 3,
-  },
-  {
-    slug: "schematic-builder",
-    title: "Insurance schematic builder",
-    description:
-      "Converts insurance program spreadsheets into PowerPoint schematics. Improved the Python conversion engine, built the frontend, and deployed it on Render.",
-    images: [
-      {
-        src: "/projects/schematic-builder.webp",
-        alt: "Schematic upload screen: a Select Spreadsheet control and a disabled Analyse File button, on a white page with a minimal header.",
-      },
-    ],
-    tags: ["Python", "FastAPI", "React", "python-pptx", "Docker", "Render"],
-    kind: "client",
-    liveUrl: "https://shematic.onrender.com",
-    repoUrl: "https://github.com/farhan-t-dev/shematic",
-    featured: false,
-    rank: 8,
+    rank: 2,
   },
   {
     slug: "propmanage",
@@ -184,7 +133,7 @@ export const projects: Project[] = [
     kind: "personal",
     repoUrl: "https://github.com/farhan-t-dev/PropManage",
     featured: true,
-    rank: 2,
+    rank: 3,
   },
   {
     slug: "marketflow",
@@ -202,66 +151,7 @@ export const projects: Project[] = [
     liveUrl: "https://marketflow-36gz.onrender.com",
     repoUrl: "https://github.com/farhan-t-dev/b2b-marketplace",
     featured: true,
-    rank: 6,
-  },
-  {
-    slug: "github-repo-finder",
-    title: "GitHub Repository Finder",
-    description:
-      "Picks a random popular GitHub repository for a chosen programming language. Uses the GitHub REST API, with the language list kept locally so the app needs no API key or third-party endpoint.",
-    images: [
-      {
-        src: "/projects/github-repo-finder.webp",
-        alt: "GitHub Repo Finder: a dark page with a language dropdown and a Find Repository button.",
-      },
-    ],
-    tags: ["JavaScript", "GitHub API"],
-    kind: "personal",
-    liveUrl: "https://farhan-t-dev.github.io/Github-repo-finder/",
-    repoUrl: "https://github.com/farhan-t-dev/Github-repo-finder",
-    featured: false,
-    rank: 9,
-  },
-  {
-    slug: "cognabase",
-    title: "Cognabase",
-    description:
-      "Self-hosted Supabase platform. Creating a project in the interface starts a new Supabase instance on the server. Worked on the full system: interface and server-side provisioning.",
-    images: [
-      {
-        src: "/projects/cognabase.webp",
-        alt: "Cognabase landing page: “Deploy Supabase On Demand”, with Start Building and Sign In buttons on a dark background.",
-      },
-    ],
-    tags: ["Next.js", "N8N", "Coolify", "Supabase", "Self-hosting"],
-    kind: "client",
-    status: "retired",
-    featured: false,
-    rank: 12,
-  },
-  {
-    slug: "checkin",
-    title: "Checkin",
-    description:
-      "Fixed Supabase and authentication issues, adjusted the UI, and configured hosting on Render.",
-    images: [{ src: "/projects/checkin.webp" }],
-    tags: ["React", "Express", "Supabase", "Render"],
-    kind: "client",
-    repoUrl: "https://github.com/farhan-t-dev/Checkin",
-    featured: false,
-    rank: 10,
-  },
-  {
-    slug: "voice-dialer",
-    title: "AI voice outreach dialer",
-    description:
-      "Works through a contact list, calls through Google Voice, and an ElevenLabs agent collects each contact's details into a dashboard.",
-    images: [{ src: "/projects/voice-dialer.webp" }],
-    tags: ["React", "Node.js", "Python", "ElevenLabs"],
-    kind: "client",
-    repoUrl: "https://github.com/farhan-t-dev/VoiceDialer-V1",
-    featured: false,
-    rank: 11,
+    rank: 4,
   },
   {
     slug: "freelance-tracker",
@@ -291,6 +181,124 @@ export const projects: Project[] = [
     rank: 5,
   },
   {
+    slug: "marketplace-migration",
+    title: "Live marketplace migration",
+    description:
+      "Moved a production Laravel marketplace from an old VPS to a new Docker Compose server: application, MySQL database, uploaded media, scheduled jobs, and the domain cutover with SSL.",
+    images: [{ src: "/projects/marketplace_migration.webp" }],
+    tags: ["Laravel", "MySQL", "Grafana", "Docker Compose", "Linux"],
+    kind: "migration",
+    scope: [
+      "Laravel application",
+      "MySQL database",
+      "Uploaded media",
+      "Scheduled jobs",
+      "Domain and SSL",
+    ],
+    featured: true,
+    rank: 6,
+  },
+  {
+    slug: "shadow-eval",
+    title: "shadow-eval",
+    description:
+      "Alpha Python CLI that compares the actions an AI agent proposed with the actions humans actually took on the same cases. Normalises and aligns both logs, labels every difference, and writes JSON, Markdown and HTML reports with confidence intervals and a PASS, FAIL or INSUFFICIENT_DATA verdict.",
+    images: [],
+    tags: ["Python", "CLI", "LLM evaluation", "Pydantic", "Jinja"],
+    kind: "personal",
+    repoUrl: "https://github.com/farhan-t-dev/shadow-eval",
+    featured: false,
+    rank: 7,
+  },
+  {
+    slug: "mindacco",
+    title: "MindAcco",
+    description:
+      "Production setup, authentication and core bug fixes, Supabase issues, and a Vercel deploy.",
+    images: [
+      {
+        src: "/projects/mindacco.webp",
+        alt: "MindAcco landing page: the headline “Structure for habits that survive a busy week” beside a weekly plan panel listing Deep Work and Daily Steps.",
+      },
+    ],
+    tags: ["Next.js", "React", "Supabase", "Vercel"],
+    kind: "client",
+    liveUrl: "https://www.mindacco.com/",
+    featured: false,
+    rank: 8,
+  },
+  {
+    slug: "asirat",
+    title: "Asirat",
+    description:
+      "Storefront and admin dashboard for an accessories brand: product grid and detail pages, a persisted cart, guest checkout with cash on delivery or manual bKash, and an owner dashboard for products and orders.",
+    images: [],
+    tags: ["Next.js", "React", "Supabase", "Zustand", "Tailwind CSS"],
+    kind: "client",
+    status: "private",
+    featured: false,
+    rank: 9,
+  },
+  {
+    slug: "schematic-builder",
+    title: "Insurance schematic builder",
+    description:
+      "Converts insurance program spreadsheets into PowerPoint schematics. Improved the Python conversion engine, built the frontend, and deployed it on Render.",
+    images: [
+      {
+        src: "/projects/schematic-builder.webp",
+        alt: "Schematic upload screen: a Select Spreadsheet control and a disabled Analyse File button, on a white page with a minimal header.",
+      },
+    ],
+    tags: ["Python", "FastAPI", "React", "python-pptx", "Docker", "Render"],
+    kind: "client",
+    liveUrl: "https://shematic.onrender.com",
+    repoUrl: "https://github.com/farhan-t-dev/shematic",
+    featured: false,
+    rank: 10,
+  },
+  {
+    slug: "voice-dialer",
+    title: "AI voice outreach dialer",
+    description:
+      "Works through a contact list, calls through Google Voice, and an ElevenLabs agent collects each contact's details into a dashboard.",
+    images: [{ src: "/projects/voice-dialer.webp" }],
+    tags: ["React", "Node.js", "Python", "ElevenLabs"],
+    kind: "client",
+    repoUrl: "https://github.com/farhan-t-dev/VoiceDialer-V1",
+    featured: false,
+    rank: 11,
+  },
+  {
+    slug: "checkin",
+    title: "Checkin",
+    description:
+      "Fixed Supabase and authentication issues, adjusted the UI, and configured hosting on Render.",
+    images: [{ src: "/projects/checkin.webp" }],
+    tags: ["React", "Express", "Supabase", "Render"],
+    kind: "client",
+    repoUrl: "https://github.com/farhan-t-dev/Checkin",
+    featured: false,
+    rank: 12,
+  },
+  {
+    slug: "cognabase",
+    title: "Cognabase",
+    description:
+      "Self-hosted Supabase platform. Creating a project in the interface starts a new Supabase instance on the server. Worked on the full system: interface and server-side provisioning.",
+    images: [
+      {
+        src: "/projects/cognabase.webp",
+        alt: "Cognabase landing page: “Deploy Supabase On Demand”, with Start Building and Sign In buttons on a dark background.",
+      },
+    ],
+    tags: ["Next.js", "N8N", "Coolify", "Supabase", "Self-hosting"],
+    kind: "client",
+    status: "retired",
+    featured: false,
+    rank: 13,
+  },
+  {
     slug: "elonmarket",
     title: "Elonmarket",
     description:
@@ -306,7 +314,49 @@ export const projects: Project[] = [
     status: "retired",
     repoUrl: "https://github.com/ElonDevs/Elonmarket",
     featured: false,
-    rank: 13,
+    rank: 14,
+  },
+  {
+    slug: "github-repo-finder",
+    title: "GitHub Repository Finder",
+    description:
+      "Picks a random popular GitHub repository for a chosen programming language. Uses the GitHub REST API, with the language list kept locally so the app needs no API key or third-party endpoint.",
+    images: [
+      {
+        src: "/projects/github-repo-finder.webp",
+        alt: "GitHub Repo Finder: a dark page with a language dropdown and a Find Repository button.",
+      },
+    ],
+    tags: ["JavaScript", "GitHub API"],
+    kind: "personal",
+    liveUrl: "https://farhan-t-dev.github.io/Github-repo-finder/",
+    repoUrl: "https://github.com/farhan-t-dev/Github-repo-finder",
+    featured: false,
+    rank: 15,
+  },
+  {
+    slug: "agent-memory-mini",
+    title: "agent-memory-mini",
+    description:
+      "Open-source contribution to a file-based session memory CLI for coding agents. Enforced ruff formatting in CI, reformatted the source and tests to match, and documented the command; the existing 136-test suite still passed.",
+    images: [],
+    tags: ["Python", "CI", "Ruff", "GitHub Actions"],
+    kind: "personal",
+    repoUrl: "https://github.com/Xylos-Labs/agent-memory-mini",
+    featured: false,
+    rank: 16,
+  },
+  {
+    slug: "bangladesh-address",
+    title: "Bangladesh Address",
+    description:
+      "Open-source contribution to a typed npm package covering Bangladesh's divisions, districts, upazilas and thanas. Added a React cascading-dropdown example and a README section wiring the package into a dependent address form.",
+    images: [],
+    tags: ["TypeScript", "React", "Vite", "npm"],
+    kind: "personal",
+    repoUrl: "https://github.com/rajuAhmed1705/bangladesh-address",
+    featured: false,
+    rank: 17,
   },
 ];
 
